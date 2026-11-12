@@ -1,0 +1,7 @@
+# Screenshot QA lokal
+qa-*.png
+qa*.mjs
+
+# File sistem
+Thumbs.db
+.DS_Store
